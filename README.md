@@ -21,4 +21,4 @@ Este repositorio centraliza plantillas, checklists y procesos para proyectos de 
 
 ## Contacto
 
-Para dudas o sujerencias, escribe a man010huitzil@gmail.com.
+Para dudas o sugerencias, escribe a man010huitzil@gmail.com.
